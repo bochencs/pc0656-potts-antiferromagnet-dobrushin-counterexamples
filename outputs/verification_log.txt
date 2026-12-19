@@ -1,0 +1,14 @@
+PASS: 1000 exact replacements, all 6 permutations, pin means, singular controls
+PASS: direct layer transfer and coordinate inversion for widths 1 through 4
+Elbow offset 0, full / severed input / t=1 ranks: (9, 3, 1)
+Elbow offset 1, full / severed input / t=1 ranks: (9, 3, 1)
+PASS: paired-port planar matrices and negative controls
+PASS: planar width 1 (3x3), offsets 0, 1: exact orders at t=1 (8, 8), det L (25, 4)
+PASS: 4D turn width 1 (3x3), offsets 0, 1: exact orders at t=1 (8, 8), det L (25, 4)
+PASS: planar width 2 (9x9), offsets 0, 1: exact orders at t=1 (48, 48), det L (64, 15625)
+PASS: 4D split width 2 (9x9), offsets 0, 1: exact orders at t=1 (48, 48), det L (64, 15625)
+PASS: 4D turn width 2 (9x9), offsets 0, 1: exact orders at t=1 (48, 48), det L (1040400, 1040400)
+PASS: planar width 3 (27x27), offsets 0, 1: exact orders at t=1 (216, 216), det L (3814697265625, 262144)
+PASS: 4D split width 3 (27x27), offsets 0, 1: exact orders at t=1 (216, 216), det L (3814697265625, 262144)
+PASS: 4D turn width 3 (27x27), offsets 0, 1: exact orders at t=1 (216, 216), det L (4834239145248605625000000000000, 371490295249281377894400)
+PASS: split and turn geometry cases: 90
